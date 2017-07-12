@@ -41,12 +41,12 @@ if $programname == 'gbproxy' then /var/log/gbproxy.log
 ```
 
 After making these files, run following commands. 
-touch /var/log/gbproxy.log
-chown syslog /var/log/gbproxy.log
-mkdir /var/log/gbproxy
-systemctl restart rsyslog
-systemctl enable gbproxy.service
-systemctl start gbproxy
+touch /var/log/gbproxy.log <br />
+chown syslog /var/log/gbproxy.log <br />
+mkdir /var/log/gbproxy <br />
+systemctl restart rsyslog <br />
+systemctl enable gbproxy.service <br />
+systemctl start gbproxy <br />
 
-Now it will start proxy automatically at boot and logs console output to /var/log/gbproxy.log instead of /var/log/syslog
-also it will rotate gbproxy.log daily to /var/log/gbproxy/ and keep last 7 logs(compressed). 
+Now it will start proxy automatically at boot and logs console output to /var/log/gbproxy.log instead of /var/log/syslog <br />
+also it will rotate gbproxy.log daily to /var/log/gbproxy/ and keep last 7 logs(compressed). <br />
