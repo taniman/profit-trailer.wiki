@@ -21,3 +21,5 @@ Did you remember to add process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0"; to your 
 Yes, but still not working?
 Try restarting your bot
 
+### Are you using a VPN and keep getting "No value was returned"?
+Try running like this java -Djava.net.preferIPv4Stack=true -jar GunbotProxyCommunity-0.9.8.jar
