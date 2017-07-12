@@ -40,7 +40,7 @@ if $programname == 'gbproxy' then /var/log/gbproxy.log
 }
 ```
 
-After making these files, run following commands. 
+After making these files, run following commands. <br />
 touch /var/log/gbproxy.log <br />
 chown syslog /var/log/gbproxy.log <br />
 mkdir /var/log/gbproxy <br />
