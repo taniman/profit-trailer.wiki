@@ -5,16 +5,16 @@
 
 
 ## All configuration that have no effect on GB and are used by standalone proxy bot
-Define the market we are trading (Currently only BTC market) 
+Define the market we are trading (Currently only BTC market)   
 `MARKET = BTC`  
 
 Enable trading (buying and selling, orders) using defined strategies for all pairs
 `ALL_trading_enabled = true`  
 
-Enable watch mode for all pairs. You running pairs/ pending orders and balance will be displayed in monitoring page
+Enable watch mode for all pairs. You running pairs/ pending orders and balance will be displayed in monitoring page  
 `ALL_watch_only_mode = false`  
 
-The default strategy to use to make buys
+The default strategy to use to make buys  
 `ALL_buy_strategy = LOWBB`  
 
 The default strategy buy value. Meaning what triggers a buy  
