@@ -49,37 +49,55 @@ Use with gain strategy to try and maximize your profit.
 In short works like a trailing profit, but will not sell at a loss. More detail in examples below  
 `ALL_trailing_profit = 1`  
 
-Enable DCA for all pairs with a balance
+Enable DCA for all pairs with a balance. Will use strategy defined in DCA.properties  
 `ALL_DCA_enabled = false`  
+
+Turn on to sell all of your coins with a balance for current market prices  
 `ALL_panic_sell_enabled = false`  
 
+Turn on sell only mode for all your coins. No new buys are accepted. You may only sell  
 `ALL_sell_only_mode = false`  
-`#Turn on sell only mode if BTC price drops x amount`
-`ALL_btc_price_drop_trigger = 8`  
-`#Turn off sell only mode if BTC price goes back up to x% amount`
-`ALL_btc_price_drop_recover_trigger = 4`  
-`#Turn on sell only mode if BTC price drops x% amount`
+
+Turn on sell only mode if BTC price drops x amount (Uses 24h change price)     
+`ALL_btc_price_drop_trigger = 4`  
+
+Turn off sell only mode if it was activated by price drop and BTC price recovers a bit to x% amount (Uses 24h change price)    
+`ALL_btc_price_drop_recover_trigger = 1`
+  
+Turn on sell only mode if BTC price rises x% amount (Uses 24h change price)   
 `ALL_btc_price_rise_trigger = 5`  
-`#Turn off sell only mode if BTC price comes back down to x% amount`
+
+Turn off sell only mode if it was activated by price rise and BTC price goes back down to x% amount (Uses 24h change price)  
 `ALL_btc_price_rise_recover_trigger = 2`  
 
-`#Turn on sell only mode if we got x consecutive buys and no sells in between`
+Turn on sell only mode if we got x consecutive buys and no sells in between (market is going down)  
 `ALL_consecutive_buy_trigger = 5`  
-`#turn off sell only mode if we got x consecutive sells with no buys in between`
+
+turn off sell only mode if we got x consecutive sells with no buys in between (market is recovering)  
 `ALL_consecutive_sell_trigger = 3`  
 
-`#If x amount of time in minutes has passed since you bought a coin, create a pending order for that pair`
-`#This enabled the bot to buy this pair again without selling the old one`
+If x amount of time in minutes has passed since we bought a coin, create a pending order for that pair  
+This enables the bot to buy this pair again  
 `ALL_pending_order_wait_time = 360`  
 
-`#Cancel pending order for specified coin if avg profit reaches specified amount`
+Cancel pending order for specified coin if avg profit reaches specified amount  
 `ALL_combined_cancel_pending_trigger = 0`  
 
-`#BTC_XRP_bought_price = 0.00004943`  
-`#BTC_SYS_DCA_enabled = false`  
-`#BTC_BCH_bought_price = 0.1`
+Specifiy the bought price for a coin. Sometimes the bot it not able to determine the correct bought price.  
+This allows us to set it manually. This setting only works if bot could not determine the price  
+BTC_XRP_bought_price = 0.00004943  
 
-`#BTC_SC_trading_enabled=false`
-`#BTC_SC_sell_value = 0.4`
+Enables or Disables DCA for specified coin  
+If ALL_DCA_enabled is true this will disable DCA only for this coin  
+`BTC_SYS_DCA_enabled = false`  
 
-`#BTC_SC_pending_order_wait_time = 180`
+Enable or Disable trading for specified coin  
+If ALL_trading_enabled is true this setting will disable trading only for this coin  
+`BTC_SC_trading_enabled=false`  
+
+Set sell value for the specified coin to specified amount  
+If ALL_sell_value is specified, this setting will override it  
+`BTC_SC_sell_value = 0.4`
+
+#Examples
+Coming up
