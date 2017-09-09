@@ -6,11 +6,8 @@ Most options can be turned off by indicated false or setting a value of 0
 
 
 ## All configuration that can enhance GB
-ProxyBot will only buy coins if the buy cost will not let your balance go below specified amount
+Only buy coins if the buy cost will not let your balance go below specified amount
 `ALL_min_buy_balance = 0.2`  
-
-Enable DCA for all pairs with a balance. Will use strategy defined in DCA.properties  
-`ALL_DCA_enabled = false`  
 
 Turn on to sell all of your coins with a balance for current market prices  
 `ALL_panic_sell_enabled = false`  
@@ -75,9 +72,6 @@ ProxyBot will only buy coins with a minimum volume of specified amount.
 If you like to trade low volume coins. keep the value low  
 `ALL_min_buy_volume = 500`  
 
-ProxyBot will only buy coins if the buy cost will not let your balance go below specified amount
-`ALL_min_buy_balance = 0.2`  
-
 Used by BB strategy to not sell without profit  
 `ALL_min_profit = 1`  
 
@@ -91,36 +85,6 @@ In short works like a trailing profit, but will not sell at a loss. More detail 
 
 Enable DCA for all pairs with a balance. Will use strategy defined in DCA.properties  
 `ALL_DCA_enabled = false`  
-
-Turn on to sell all of your coins with a balance for current market prices  
-`ALL_panic_sell_enabled = false`  
-
-Turn on sell only mode for all your coins. No new buys are accepted. You may only sell  
-`ALL_sell_only_mode = false`  
-
-Turn on sell only mode if BTC price drops x amount (Uses 24h change price)     
-You will recieve a telegram message to inform you of this  
-`ALL_btc_price_drop_trigger = 4`  
-
-Turn off sell only mode if it was activated by price drop and BTC price recovers a bit to x% amount (Uses 24h change price)    
-You will recieve a telegram message to inform you of this  
-`ALL_btc_price_drop_recover_trigger = 1`
-  
-Turn on sell only mode if BTC price rises x% amount (Uses 24h change price)   
-You will recieve a telegram message to inform you of this  
-`ALL_btc_price_rise_trigger = 5`  
-
-Turn off sell only mode if it was activated by price rise and BTC price goes back down to x% amount (Uses 24h change price)  
-You will recieve a telegram message to inform you of this  
-`ALL_btc_price_rise_recover_trigger = 2`  
-
-Turn on sell only mode if we got x consecutive buys and no sells in between (market is going down)  
-You will recieve a telegram message to inform you of this  
-`ALL_consecutive_buy_trigger = 5`  
-
-turn off sell only mode if we got x consecutive sells with no buys in between (market is recovering)  
-You will recieve a telegram message to inform you of this  
-`ALL_consecutive_sell_trigger = 3`  
 
 If x amount of time in minutes has passed since we bought a coin, create a pending order for that pair  
 This enables the bot to buy this pair again  
