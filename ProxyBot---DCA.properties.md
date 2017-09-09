@@ -29,7 +29,7 @@ sell trigger indicates how much profit the coin should have to even think about 
 * Average down my coins if they have a loss of 6% or more and HIGHBB 0 is lower than the average buy price of my coin  
   `buy_strategy = HIGHBB`  
   `buy_value = 0`  
-  `buy_trigger = -4`  
+  `buy_trigger = -6`  
 
 * Average down my coins if they have a loss of 2% or more and current price drops below lowbb -20  
   `buy_strategy = LOWBB`  
