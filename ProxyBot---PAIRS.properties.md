@@ -1,7 +1,7 @@
 # PAIRS Configuration and more
-### All properties starting with ALL_ can also be defined as coinpair_ 
-### Example ALL_trading_enabled = true or BTC_ETH_trading_enabled = true  
-### A coin pair setting takes priority over ALL_ settings  
+All properties starting with ALL_ can also be defined as coinpair_ 
+Example ALL_trading_enabled = true or BTC_ETH_trading_enabled = true  
+A coin pair setting takes priority over ALL_ settings  
 
 
 ## All configuration that have no effect on GB and are used by standalone proxy bot
@@ -85,7 +85,7 @@ Cancel pending order for specified coin if avg profit reaches specified amount
 
 Specifiy the bought price for a coin. Sometimes the bot it not able to determine the correct bought price.  
 This allows us to set it manually. This setting only works if bot could not determine the price  
-BTC_XRP_bought_price = 0.00004943  
+`BTC_XRP_bought_price = 0.00004943`  
 
 Enables or Disables DCA for specified coin  
 If ALL_DCA_enabled is true this will disable DCA only for this coin  
@@ -99,5 +99,5 @@ Set sell value for the specified coin to specified amount
 If ALL_sell_value is specified, this setting will override it  
 `BTC_SC_sell_value = 0.4`
 
-#Examples
+# Examples
 Coming up
