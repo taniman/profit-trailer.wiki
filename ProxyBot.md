@@ -3,7 +3,7 @@
 ### Base Setup
 [application.properties]
 
-### Basic configuration
+### Global configuration
 [configuration.properties](https://github.com/taniman/gunbotproxycommunity/wiki/ProxyBot---configuration.properties)
 
 ### Manage the different options for trading with the ProxyBot or enhancing GB
