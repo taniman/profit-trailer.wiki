@@ -1,4 +1,10 @@
-These are the different files that make up the ProxyBot.
+## These are the different files that make up the ProxyBot.
+
+### Base Setup
+[application.properties]
+
+### Basic configuration
+[configuration.properties]
 
 ### Manage the different options for trading with the ProxyBot or enhancing GB
 [PAIRS.properties](https://github.com/taniman/gunbotproxycommunity/wiki/ProxyBot---PAIRS.properties)
