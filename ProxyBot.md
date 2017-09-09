@@ -1,7 +1,13 @@
+# ProxyBot features
+To use all the new and great features of the ProxyBot you should start by enabling server.botMode in application.properties  
+
+The proxy bot works in the same way as the old proxy. So just follow that tutorial to get thing up and running.  
+
+
 ## These are the different files that make up the ProxyBot.
 
 ### Base Setup
-[application.properties]
+[application.properties](https://github.com/taniman/gunbotproxycommunity/wiki/ProxyBot---application.properties)
 
 ### Global configuration
 [configuration.properties](https://github.com/taniman/gunbotproxycommunity/wiki/ProxyBot---configuration.properties)
