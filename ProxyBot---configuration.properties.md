@@ -28,5 +28,5 @@ This allows GB and ProxyBot to make new buys for that coin
 `hideDust = true`
 
 Use test mode to setup and test new settings without actually buying/selling your coins  
-All sell and buy orders are logged in the console so you know what happened  
+All sell and buy orders are logged in the console instead of actually send to poloniex.
 `testMode = true`  
