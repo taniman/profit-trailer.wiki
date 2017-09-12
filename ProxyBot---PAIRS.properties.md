@@ -15,7 +15,7 @@ Turn on to sell all of your coins with a balance for current market prices
 Turn on sell only mode for all your coins. No new buys are accepted. You may only sell  
 `ALL_sell_only_mode = false`  
 
-Turn on sell only mode if BTC price drops x amount (Uses 24h change price)    
+Turn on sell only mode if BTC price drops x% amount (Uses 24h change price)    
 You will recieve a telegram message to inform you of this   
 `ALL_btc_price_drop_trigger = 4`  
 
