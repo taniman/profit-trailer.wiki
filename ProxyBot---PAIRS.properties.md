@@ -48,7 +48,7 @@ Define the market we are trading (Currently only BTC market)
 Enable trading (buying and selling, orders) using defined strategies for all pairs
 `ALL_trading_enabled = true`  
 
-Enable watch mode for all pairs. You running pairs/ pending orders and balance will be displayed in monitoring page  
+Enable watch mode for all pairs. Your running pairs/pending orders and balance will be displayed in monitoring page.  
 `ALL_watch_only_mode = false`  
 
 The default strategy to use to make buys  
