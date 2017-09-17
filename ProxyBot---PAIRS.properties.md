@@ -2,10 +2,7 @@
 All properties starting with ALL_ can also be defined as coinpair_ 
 Example ALL_trading_enabled = true or BTC_ETH_trading_enabled = true  
 A coin pair setting takes priority over ALL_ settings  
-Most options can be turned off by indicated false or setting a value of 0
-
-## How BB is calculated
-https://i.imgur.com/3uwN2ul.png  
+Most options can be turned off by indicated false or setting a value of 0 
 
 ## All configuration that can enhance GB
 Only buy coins if the buy cost will not let your balance go below specified amount
@@ -123,6 +120,9 @@ This options however will skip order book and set the specified bought price and
 `BTC_XRP_override_bought_date = 2017-01-01`
 
 # Examples
+
+### How is BB calculated
+https://i.imgur.com/3uwN2ul.png 
 
 ### How does trailing profit work?
 sell value is the amount you want as profit  
