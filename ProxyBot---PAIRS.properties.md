@@ -1,5 +1,5 @@
 # PAIRS Configuration and more
-All properties starting with ALL_ can also be defined as coinpair_ 
+All properties starting with ALL_ can also be defined as coinpair_  
 Example ALL_trading_enabled = true or BTC_ETH_trading_enabled = true  
 A coin pair setting takes priority over ALL_ settings  
 Most options can be turned off by indicated false or setting a value of 0 
