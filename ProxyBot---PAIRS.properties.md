@@ -41,7 +41,7 @@ You will recieve a telegram message to inform you of this
 
 
 ## All configuration that have no effect on GB and are used by standalone proxy bot
-Define the market we are trading (Currently only BTC market)   
+Define the market we are trading (BTC, ETH, XMR, USDT)  
 `MARKET = BTC`  
 
 Enable trading (buying and selling, orders) using defined strategies for all pairs
