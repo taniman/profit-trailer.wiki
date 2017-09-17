@@ -121,7 +121,7 @@ This options however will skip order book and set the specified bought price and
 
 # Examples
 
-### How is BB calculated
+### How is BB calculated?
 https://i.imgur.com/3uwN2ul.png 
 
 ### How does trailing profit work?
