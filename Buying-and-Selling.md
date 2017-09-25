@@ -39,6 +39,21 @@ Possible buy values example
 -3 -> buy if the current price is 3% below (or lower) the lowest SMA line   
 3 -> buy if the current price is 3% above (or lower) the lowest SMA line   
 
+Buy as soon as EMA spread reaches your specified value.  
+Stategy = `EMASPREAD`  
+EMASPREAD value is a percentage spread difference between EMA1 (slow) and EMA2 (fast)  
+Calculation: (EMA2 / EMA1 - 1) * 100% -> result of this calculation is the spread  
+Possible buy values example   
+-1 -> buy if the current spread is -1% or bigger (EMA2 is lower than EMA1)  
+1 -> buy if the current spread is 1% or bigger (EMA2 is higher than EMA1)  
+
+Buy as soon as SMA spread reaches your specified value.  
+Stategy = `SMASPREAD`  
+SMASPREAD value is a percentage spread difference between SMA1 (slow) and SMA2 (fast)  
+Calculation: (SMA2 / SMA1 - 1) * 100% -> result of this calculation is the spread  
+Possible buy values example   
+-1 -> buy if the current spread is -1% or bigger (SMA2 is LOWER than SMA1)  
+0.5 -> buy if the current spread is 0.5% or bigger (SMA2 is HIGHER than SMA1)  
 
 # Selling
 ### Find below all sell strategies currently available
