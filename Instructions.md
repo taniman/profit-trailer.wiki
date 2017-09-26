@@ -1,4 +1,4 @@
-Welcome to the Proxybot wiki!
+Welcome to the ProxyBot wiki!
 
 ### Download the latest release of proxybot.zip
 * https://github.com/taniman/gunbotproxycommunity/releases
