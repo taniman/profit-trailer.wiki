@@ -4,7 +4,7 @@ Welcome to the ProxyBot wiki!
 * https://github.com/taniman/proxy-bot/releases
 
 ### Check the manual to setup and check if everything is working correctly.
-* https://github.com/taniman/proxy-bot/tree/proxybot
+* https://github.com/taniman/proxy-bot/
 
 ### Activate the bot
 * In application.properties set `server.botMode` to `true`
