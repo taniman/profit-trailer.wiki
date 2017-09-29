@@ -7,7 +7,7 @@ The proxy bot works in the same way as the old proxy. So just follow that tutori
 ## These are the different files that make up the ProxyBot.
 
 ### Base Setup
-[application.properties](https://github.com/taniman/proxy-bit/wiki/ProxyBot---application.properties)
+[application.properties](https://github.com/taniman/proxy-bot/wiki/ProxyBot---application.properties)
 
 ### Global configuration
 [configuration.properties](https://github.com/taniman/proxy-bot/wiki/ProxyBot---configuration.properties)
