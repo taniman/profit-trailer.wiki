@@ -14,8 +14,8 @@ If set to 0 this option is ignored and there is no limit to amount of times DCA 
 `max_buy_times = 0`
 
 The strategy to use to buy more coins.   
-`buy_value` indicates the % above (or below if negative) the buy_strategy to execute the buy.   
-`buy_trigger` indicates how much loss the coin should have *before* activating DCA on it.   
+'buy_value' indicates the % above (or below if negative) the buy_strategy to execute the buy.   
+'buy_trigger' indicates how much loss the coin should have *before* activating DCA on it.   
 `buy_strategy = HIGHBB`  
 `buy_value = 0`  
 `buy_trigger = -4`  
