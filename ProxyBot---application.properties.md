@@ -23,7 +23,7 @@ Dont use the same apiKey as default_apiKey to avoid nonce errors
 `apiKey1 = `  
 `apiSecret1 = `  
 
-The amount of time the proxy will block new buy orders to allow Gunbot from double buying  
+The amount of time the proxy will block new buy orders to prevent double buys
 `doubleBuyProtectionSeconds = 60`  
 
 Set this to a higher number to fix persitent nonce errors. Probably GB put an extra 0 to your apiKey nonce    
