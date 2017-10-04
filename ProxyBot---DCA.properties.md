@@ -13,8 +13,9 @@ Define max amount of times DCA is allowed to buy a pair.
 If set to 0 this option is ignored and there is no limit to amount of times DCA buys.  
 `max_buy_times = 0`
 
-The strategy to use to buy more coins.  
-buy trigger indicates how much loss the coin should have to even think about activating DCA on it.  
+The strategy to use to buy more coins.   
+`buy_value` indicates the % above (or below if negative) the buy_strategy to execute the buy.   
+`buy_trigger` indicates how much loss the coin should have *before* activating DCA on it.   
 `buy_strategy = HIGHBB`  
 `buy_value = 0`  
 `buy_trigger = -4`  
@@ -40,9 +41,9 @@ sell trigger indicates how much profit the coin should have to even think about 
   `buy_value = -20`  
   `buy_trigger = -2`  
 
-* Sell my average down coins if they reach a profit of 1%.  
+* Sell my average down coins if they reach a profit of 0.6%.  
   `sell_strategy = GAIN`  
-  `sell_value = 0.6` 
+  `sell_value = 0.0` 
 
 * Sell my average down coins if price is higher than HIGHBB 35 and we have at least a profit of 0.6%  
   `sell_strategy = HIGHBB`  
