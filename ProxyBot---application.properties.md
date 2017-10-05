@@ -1,5 +1,8 @@
 # Application properties. The important stuff
 
+Use to set the exchange you want the bot to connect to. Possible values (POLONIEX,BITTREX)  
+`trading.exchange = BITTREX`
+
 The default ports that are used by ProxyBot  
 If these are not set in the file, the values below will be used by default  
 Change these values if you want to start a second instance of ProxyBot on the same machine  
@@ -28,3 +31,7 @@ The amount of time the proxy will block new buy orders to prevent double buys
 
 Set this to a higher number to fix persitent nonce errors. Probably GB put an extra 0 to your apiKey nonce    
 `connection.nonceLength = 17`    
+
+
+Set a timezone offset to fix the date/time displayed on the monitoring page  
+`server.timeZoneOffset = +2`
