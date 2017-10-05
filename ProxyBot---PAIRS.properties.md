@@ -5,7 +5,7 @@ A coin pair setting takes priority over ALL_ settings
 Most options can be turned off by indicated false or setting a value of 0 
 
 ## All configuration that can enhance GB
-Only buy coins if the buy cost will not let your balance go below specified amount
+Only buy coins if the buy cost will not let your balance go below specified amount  
 `ALL_min_buy_balance = 0.2`  
 
 Turn on to sell all of your coins with a balance for current market prices  
@@ -41,7 +41,7 @@ You will recieve a telegram message to inform you of this
 
 
 ## All configuration that have no effect on GB and are used by standalone proxy bot
-Define the market we are trading (BTC, ETH, XMR, USDT)  
+Define the market we are trading (BTC, ETH, XMR or USDT)  
 `MARKET = BTC`  
 
 Enable trading (buying,selling and orders) using defined strategies for all pairs
@@ -89,11 +89,15 @@ Enable DCA for all pairs with a balance. Will use strategy defined in DCA.proper
 `ALL_DCA_enabled = false`  
 
 If x amount of time in minutes has passed since we bought a coin, create a pending order for that pair  
-This enables the bot to buy this pair again  
+This enables the bot to buy this pair again   
 `ALL_pending_order_wait_time = 360`  
 
 Cancel pending order for specified coin if avg profit reaches specified amount  
 `ALL_combined_cancel_pending_trigger = 0`  
+
+Set the value that will trigger a stop loss order  
+If the value of a coin drops below stop loss trigger, it will be automatically sold  
+`ALL_stop_loss_trigger = -10`
 
 Specifiy the bought price for a coin. Sometimes the bot it not able to determine the correct bought price.  
 This allows us to set it manually. This setting only works if bot could not determine the price  
