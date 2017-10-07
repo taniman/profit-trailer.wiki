@@ -3,6 +3,13 @@
 Use to set the exchange you want the bot to connect to. Possible values (POLONIEX,BITTREX)  
 `trading.exchange = BITTREX`
 
+Use to change the monitoring page title (Browser tab text)  
+`server.sitename = Polo BTC`  
+
+Set a password to require login before allowing access to your monitoring page  
+A cookie is then set that will stay on your machine for 7 days   
+`server.password = MyServerPassword`
+
 The default ports that are used by ProxyBot  
 If these are not set in the file, the values below will be used by default  
 Change these values if you want to start a second instance of ProxyBot on the same machine  
