@@ -10,6 +10,9 @@ Set a password to require login before allowing access to your monitoring page
 A cookie is then set that will stay on your machine for 7 days   
 `server.password = MyServerPassword`
 
+Set how many days of sell log history to show  
+`trading.logHistory = 2`
+
 The default ports that are used by ProxyBot  
 If these are not set in the file, the values below will be used by default  
 Change these values if you want to start a second instance of ProxyBot on the same machine  
