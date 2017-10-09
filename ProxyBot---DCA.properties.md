@@ -20,12 +20,12 @@ The strategy to use to buy more coins.
 `buy_value = 0`  
 `buy_trigger = -4`  
 
-Allow DCA to buy if there's enough volume in order book to fill the order
-This prevent partial buys that might disturb the DCA strategy
-100% means there should be at least the amount we wanna buy in the orderbook
-150% means. there shoud be 150% of the amount we wanna buy in the orderbook to issue the buy order
-So if you need 5 coins at price A..orderbook should have atleast 7.5 coins at price A or lower
-buy_available_volume_trigger = 150
+Allow DCA to buy if there's enough volume in order book to fill the order  
+This prevent partial buys that might disturb the DCA strategy  
+100% means there should be at least the amount we wanna buy in the orderbook  
+150% means. there shoud be 150% of the amount we wanna buy in the orderbook to issue the buy order  
+So if you need 5 coins at price A..orderbook should have atleast 7.5 coins at price A or lower  
+`buy_available_volume_trigger = 150`
 
 The strategy to use to sell the coins (GAIN)  
 `sell_strategy = GAIN`  
