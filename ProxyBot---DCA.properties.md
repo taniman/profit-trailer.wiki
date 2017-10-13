@@ -13,6 +13,10 @@ Define max amount of times DCA is allowed to buy a pair.
 If set to 0 this option is ignored and there is no limit to amount of times DCA buys.  
 `max_buy_times = 0`
 
+Max spread % between lowest ask and highest bid to allow a new buy order  
+if spread is too big, most likely there was a coin dump/pump and you are buying too high  
+`max_buy_spread = 2`  
+
 The strategy to use to buy more coins.   
 'buy_value' indicates the % above (or below if negative) the buy_strategy to execute the buy.   
 'buy_trigger' indicates how much loss the coin should have *before* activating DCA on it.   
