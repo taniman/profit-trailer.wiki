@@ -97,7 +97,7 @@ Cancel pending order for specified coin if avg profit reaches specified amount
 
 Set the value that will trigger a stop loss order  
 If the value of a coin drops below stop loss trigger, it will be automatically sold  
-Stop loss feature is NOT for DCA.
+Stop loss feature is NOT for DCA.  
 `ALL_stop_loss_trigger = -10`
 
 Set to ignore low satoshi coins.   
