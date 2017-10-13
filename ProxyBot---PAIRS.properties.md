@@ -100,6 +100,13 @@ If the value of a coin drops below stop loss trigger, it will be automatically s
 Stop loss feature is NOT for DCA.
 `ALL_stop_loss_trigger = -10`
 
+Set to ignore low satoshi coins.   
+`ALL_min_buy_price = 0.00000500`  
+
+Max spread % between lowest ask and highest bid  to allow a new buy order  
+if spread is too big, most likely there was a coin dump/pump and you are buying too high  
+`ALL_max_buy_spread = 2`  
+
 Specifiy the bought price for a coin. Sometimes the bot it not able to determine the correct bought price.  
 This allows us to set it manually. This setting only works if bot could not determine the price  
 `BTC_XRP_bought_price = 0.00004943`  
