@@ -29,7 +29,24 @@ This prevent partial buys that might disturb the DCA strategy
 100% means there should be at least the amount we wanna buy in the orderbook  
 150% means. there shoud be 150% of the amount we wanna buy in the orderbook to issue the buy order  
 So if you need 5 coins at price A..orderbook should have atleast 7.5 coins at price A or lower  
-`buy_available_volume_trigger = 150`
+`buy_available_volume_trigger = 150`  
+
+Set to activate trailing profit when doing DCA   
+`trailing_profit = 0`  
+
+Set to enable trailing buys for all DCA strategies that support it.  
+`trailing_buy = 0`  
+
+Set the value that will trigger a stop loss order
+If the value of a coin drops below stop loss trigger, it will be automatically sold
+Stop loss feature is NOT for DCA.  
+`stop_loss_trigger = 0`
+
+If x amount of time in minutes has passed since we bought a coin, create a pending order for that pair
+`pending_order_wait_time = 0`
+
+Set this value to true to allow DCA to continue buying even if no new buys are allowed.
+`ignore_sell_only_mode = false`
 
 The strategy to use to sell the coins (GAIN)  
 `sell_strategy = GAIN`  
