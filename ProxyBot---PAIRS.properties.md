@@ -107,6 +107,10 @@ Max spread % between lowest ask and highest bid  to allow a new buy order
 if spread is too big, most likely there was a coin dump/pump and you are buying too high  
 `ALL_max_buy_spread = 2`  
 
+Max amount of pairs that the bot is allowed  
+Once the max is reached, the bot will not buy any new pairs until we sell. DCA is still allowed to buy  
+`ALL_max_trading_pairs = 0`  
+
 Specifiy the bought price for a coin. Sometimes the bot it not able to determine the correct bought price.  
 This allows us to set it manually. This setting only works if bot could not determine the price  
 `BTC_XRP_bought_price = 0.00004943`  
