@@ -74,7 +74,7 @@ sell trigger indicates how much profit the coin should have to even think about 
 
 * Sell my average down coins if they reach a profit of 0.6%.  
   `sell_strategy = GAIN`  
-  `sell_value = 0.0` 
+  `sell_value = 0.6` 
 
 * Sell my average down coins if price is higher than HIGHBB 35 and we have at least a profit of 0.6%  
   `sell_strategy = HIGHBB`  
