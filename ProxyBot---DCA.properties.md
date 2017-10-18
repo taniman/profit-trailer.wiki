@@ -1,5 +1,4 @@
-# Dollar Cost Averaging (GB Double UP)
-### You dont need GB for DCA to work, but you can combine the best of both worlds.
+# Dollar Cost Averaging (Martingale)
 
 Enable or Disable DCA functionality.  
 `enabled = true`  
