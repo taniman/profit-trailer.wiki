@@ -5,3 +5,6 @@
 * ### Files
   * [application.properties](https://github.com/taniman/proxy-bot/wiki/application.properties)
   * [configuration.properties](https://github.com/taniman/proxy-bot/wiki/configuration.properties)
+  * [PAIRS.properties](https://github.com/taniman/proxy-bot/wiki/PAIRS.properties)
+  * [DCA.properties](https://github.com/taniman/proxy-bot/wiki/DCA.properties)
+  * [INDICATORS.properties](https://github.com/taniman/proxy-bot/wiki/INDICATORS.properties)
