@@ -2,7 +2,9 @@
 All properties starting with ALL_ can also be defined as coinpair_  
 Example ALL_trading_enabled = true or BTC_ETH_trading_enabled = true  
 A coin pair setting takes priority over ALL_ settings  
-Most options can be turned off by indicated false or setting a value of 0 
+Most options can be turned off by indicated false or setting a value of 0
+ALL coin pair examples on this page are for poloniex exchange  
+For bittrex coin pairs are defined like BTC-ETH
 
 Define the market we are trading (BTC, ETH, XMR or USDT)  
 `MARKET = BTC`  
