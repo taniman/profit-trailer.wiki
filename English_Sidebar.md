@@ -8,3 +8,6 @@
   * [PAIRS.properties](https://github.com/taniman/proxy-bot/wiki/PAIRS.properties)
   * [DCA.properties](https://github.com/taniman/proxy-bot/wiki/DCA.properties)
   * [INDICATORS.properties](https://github.com/taniman/proxy-bot/wiki/INDICATORS.properties)
+
+* ### Trading
+  * [Buy and Sell Strategies](https://github.com/taniman/proxy-bot/wiki/Buying-and-Selling)
