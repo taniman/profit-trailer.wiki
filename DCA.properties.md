@@ -37,8 +37,7 @@ Set to enable trailing buys for all DCA strategies that support it.
 `trailing_buy = 0`  
 
 Set the value that will trigger a stop loss order
-If the value of a coin drops below stop loss trigger, it will be automatically sold
-Stop loss feature is NOT for DCA.  
+If the value of a coin drops below stop loss trigger, it will be automatically sold  
 `stop_loss_trigger = 0`  
 
 If x amount of time in minutes has passed since we bought a coin, create a pending order for that pair  
