@@ -53,8 +53,7 @@ Average Buy price 0.00180247
 The bot again will double our units   
 Since we have 2.91666664 units of QTUM, the bot will proceed and buy another 2.91666664 units at the current price   
 Let's say the price is currently 0.00170333  
-After this purchase goes thru, we will have  
-5.83333328 units of QTUM  
+After this purchase goes thru, we will have 5.83333328 units of QTUM   
 Average Buy price 0.00175290  
 
 **For trigger 5** to kick in, the price would have to drop -5.5% (0.00165649) of our latest average price (0.00175290)  
