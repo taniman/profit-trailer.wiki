@@ -10,4 +10,4 @@
 
 ## Trading
   * [Buy and Sell Strategies](https://github.com/taniman/proxy-bot/wiki/Buying-and-Selling)
-  * [ANDEERSON DCA](https://github.com/taniman/proxy-bot/wiki/ANDERSON-DCA-strategy)
+  * [ANDERSON DCA](https://github.com/taniman/proxy-bot/wiki/ANDERSON-DCA-strategy)
