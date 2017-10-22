@@ -6,10 +6,6 @@ Welcome to the ProxyBot wiki!
 ### Check the manual to setup and check if everything is working correctly.
 * https://github.com/taniman/proxy-bot/
 
-### Activate the bot
-* In application.properties set `server.botMode` to `true`
-
-
 ### Check the wiki for explanation of all the properties available for the bot
 * https://github.com/taniman/proxy-bot/wiki/ProxyBot
 
