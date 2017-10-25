@@ -15,8 +15,7 @@ We will use the following as an example for DCA.properties configuration
 `buy_trigger_4 = -5.5`  
 `buy_trigger_5 = -5.5`  
 `sell_strategy = GAIN`  
-`sell_value = 0.8`  
-`sell_trigger = 0.8`  
+`sell_value = 0.8`    
 `max_buy_spread = 2`  
 `trailing_profit = 0.2`  
 `trailing_buy = 0.3`  
