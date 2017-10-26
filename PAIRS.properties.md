@@ -175,8 +175,8 @@ Dont wanna change your super settings?  Try this
 
 - Manual FORCE override
   - http://localhost:8081/settings/overrideSellOnlyMode?enabled=false
-  - sell only mode will not reactivate until you either reset this override or you restart proxy
+  - sell only mode will not reactivate until you either reset this override or you restart bot
 
 - Reset Manual FORCE override
   - http://localhost:8081/settings/overrideSellOnlyMode
-  - or restart the proxy
+  - or restart the bot
