@@ -16,5 +16,5 @@ This allows the bot to make new buys for that coin
 
 Use test mode to setup and test new settings without actually buying/selling your coins  
 All sell and buy orders are logged in the console instead of actually send to poloniex.  
-This option is NOT to paper trade. The bot does not do paper trading
+This option is NOT to paper trade. The bot does not do paper trading  
 `testMode = true`  
