@@ -77,7 +77,7 @@ sell trigger indicates how much profit the coin should have to even think about 
   `buy_trigger = -2`  
 
 * Average down my coins using the ANDERSON strategy  
-  Complete explanation on this page [ANDERSON DCA strategy](https://github.com/taniman/proxy-bot/wiki/ANDERSON-DCA-strategy)  
+  Complete explanation on this page [ANDERSON DCA strategy](https://github.com/taniman/profit-trailer/wiki/ANDERSON-DCA-strategy)  
   `buy_strategy = ANDERSON`  
   `buy_style = DOUBLEDOWN`  
   `buy_trigger_1 = -3.5`   
