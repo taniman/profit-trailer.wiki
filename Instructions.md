@@ -1,13 +1,13 @@
 Welcome to the ProfitTrailer wiki!
 
-### Download the latest release of proxybot.zip
+### Download the latest release of ProfitTrailer.zip
 * https://github.com/taniman/profit-trailer/releases
 
 ### Check the manual to setup and check if everything is working correctly.
 * https://github.com/taniman/profit-trailer/
 
 ### Check the wiki for explanation of all the properties available for the bot
-* https://github.com/taniman/profit-trailer/wiki/ProfitTrailer
+* https://github.com/taniman/profit-trailer/wiki/
 
 ### Once everything is up and running open 
 * http://localhost:8081/monitoring
