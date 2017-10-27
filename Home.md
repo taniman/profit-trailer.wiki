@@ -4,7 +4,7 @@ ProfitTrailer is a smart crypto currency trading bot.
 It gives you the ability to trade using different exchanges in a fast and simple way.
 
 # Interface
-![the bot](http://profittrailer.io/bot.png)
+![the bot](http://profittrailer.io/bots.png)
 
 # ProfitTrailer features
 Please take a look below at PAIRS.properties for a list of all options available
