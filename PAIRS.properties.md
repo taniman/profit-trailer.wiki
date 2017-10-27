@@ -96,7 +96,7 @@ Cancel pending order for specified coin if avg profit reaches specified amount
 
 Set the value that will trigger a stop loss order  
 If the value of a coin drops below stop loss trigger, it will be automatically sold  
-**NOTE: stop loss should be set as a negative value**   
+**NOTE: stop loss positive values are automatically converted to negative value**    
 `ALL_stop_loss_trigger = -10`
 
 Set to ignore low satoshi coins.   
