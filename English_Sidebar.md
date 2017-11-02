@@ -1,5 +1,6 @@
 ## Getting started
   * [Instructions](https://github.com/taniman/proxy-bot/wiki/Instructions)
+  * [Setup SSL - Draft](https://github.com/taniman/profit-trailer/wiki/Setup-SSL-certificate-(Linux))
 
 ## Files
   * [application.properties](https://github.com/taniman/proxy-bot/wiki/application.properties)
