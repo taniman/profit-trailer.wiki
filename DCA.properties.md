@@ -94,3 +94,10 @@ sell trigger indicates how much profit the coin should have to even think about 
   `sell_strategy = HIGHBB`  
   `sell_value = 35`  
   `sell_trigger = 0.6` 
+
+### Additional DCA buy strategies
+ * EMASPREAD
+ * EMAGAIN
+ * SMASPREAD
+ * SMAGAIN  
+Check [buy and sell strategies](https://github.com/taniman/profit-trailer/wiki/Buying-and-Selling)
