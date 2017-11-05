@@ -1,7 +1,7 @@
 # Welcome
 Thank you for your interest in ProfitTrailer.  
-ProfitTrailer is a smart crypto currency trading bot. 
-It gives you the ability to trade using different exchanges in a fast and simple way.
+ProfitTrailer is a smart crypto currency trading bot. It gives you the ability to automatically trade using different exchanges in a fast and simple way.
+24 hours a day, 7 days a week!
 
 # Interface
 ![the bot](http://profittrailer.io/newbot.png)
