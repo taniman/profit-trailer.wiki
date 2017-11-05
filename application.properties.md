@@ -13,23 +13,17 @@ A cookie is then set that will stay on your machine for 7 days
 Set how many days of sell log history to show  
 `trading.logHistory = 2`
 
-The default ports that are used by ProxyBot  
-If these are not set in the file, the values below will be used by default  
-Change these values if you want to start a second instance of ProxyBot on the same machine  
-Additionally you can also set server.additionalPort = 0 to disable this port  
-server.port is always HTTPS  
-`server.port = 443`  
-`server.additionalPort = 8081`  
+The port that is being used by the bot     
+Change this value if you want to start a second instance of the bot on the same machine  
+`server.port = 8081`   
 
-Max amount of times the proxy will try to get a correct response from poloniex before giving up  
-`connection.maxRetries = 6`  
-
-This apiKey pair will do all the heavy lifting  
+Put here your licensed API key     
 `default_apiKey = `  
 `default_apiSecret =  `  
 
-This apiKey will do the buying and selling and orders canceling stuff   
-Dont use the same apiKey as default_apiKey to avoid nonce errors  
+Put here a second api key that will be used to do all the buying and selling  
+This api key does **NOT** need to be activated  
+Don' t use the same apiKey as default_apiKey to avoid delays    
 `trading_apiKey = `  
 `trading_apiSecret = `  
 
