@@ -105,7 +105,7 @@ If the value of a coin drops below stop loss trigger, it will be automatically s
 **NOTE: stop loss positive values are automatically converted to negative value**    
 `ALL_stop_loss_trigger = -10`
 
-Set the amount of minutes that the bot is not allowed to buy a coin after if was sold by stop loss trigger
+Set the amount of minutes that the bot is not allowed to buy a coin after if was sold by stop loss trigger  
 `ALL_stop_loss_timeout` = 5`
 
 Set to ignore low satoshi coins.   
