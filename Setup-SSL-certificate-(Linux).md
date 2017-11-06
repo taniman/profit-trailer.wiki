@@ -8,9 +8,4 @@
    `server.ssl.key-store-password: yourpassword`  
    `server.ssl.key-password: yourpassword`  
    `server.ssl.keyStoreType: PKCS12`  
-   `server.ssl.keyAlias: youralias`  
-
-3. For people not wanting to go through the hassle, use at own risk! **Self Signed Certificate**  
-   `server.ssl.key-store: classpath: poloniex.keystore`  
-   `server.ssl.key-store-password: poloniex`  
-   `server.ssl.key-password: poloniex`  
+   `server.ssl.keyAlias: youralias`   
