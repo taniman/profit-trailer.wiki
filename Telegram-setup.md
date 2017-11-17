@@ -9,9 +9,9 @@
    This bot will reveal your Chat ID
 
 4. Edit application.properties and set:
-    - telegram.botToken = "your bot token"
-    - telegram.chatId = "your chat id"
-    - telegram.postNewOrders = true
+    `telegram.botToken = "your bot token"`
+    `telegram.chatId = "your chat id"`
+    `telegram.postNewOrders = true`
 
 5. Restart ProfitTrailer
 
