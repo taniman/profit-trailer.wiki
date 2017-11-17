@@ -2,6 +2,7 @@
   * [Instructions](https://github.com/taniman/proxy-bot/wiki/Instructions)
   * [Setup SSL - Draft](https://github.com/taniman/profit-trailer/wiki/Setup-SSL-certificate-(Linux))
   * [Known issues](https://github.com/taniman/profit-trailer/wiki/Known-issues)
+  * [Telegram setup](https://github.com/taniman/profit-trailer/wiki/Telegram-setup)
 
 ## Files
   * [application.properties](https://github.com/taniman/proxy-bot/wiki/application.properties)
