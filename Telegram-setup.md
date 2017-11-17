@@ -2,6 +2,7 @@
 
 1. Talk to @BotFather (NOT to be confused with TheBotFather channel!!!)    
    Once there type "/newbot" to create a bot. Answer the questions by typing answers and pressing enter.  
+   You will receive a message containing your bot token.
 
 2. Start a chat with your bot's name (for ex. @MyTPBot) and press start button
 
