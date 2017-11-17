@@ -1,7 +1,4 @@
-# Known issues ProfitTrailer 1.2.5.2+
-
-* Setting your sell strategy to HIGHBB does break your monitor updates.
-ProfitTrailer will do trades, but you won't see the pairs in the gui
+# Known issues ProfitTrailer 1.2.5.4+
 
 * If you encounter the following error message in the log: `ERROR Application - Please fix: trading_apiKey — INVALID_SIGNATURE`
 
