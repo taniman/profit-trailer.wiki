@@ -12,4 +12,4 @@ ProfitTrailer will do trades, but you won't see the pairs in the gui
  5. Save
  6. Use that API key/secret for default and trading. (testing purposes only)
  7. Register that new key with @ProfitTrailerAssistantBot
- 8. Cross your fingers, stomp your feet 3 times, and start the bot (but don't clap your hands, just don't!)
+ 8. Cross your fingers, stomp your feet 3 times while spinning around, and start the bot (but don't clap your hands, just don't!)
