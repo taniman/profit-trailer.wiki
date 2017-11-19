@@ -16,4 +16,4 @@
   * [ANDERSON DCA](https://github.com/taniman/proxy-bot/wiki/ANDERSON-DCA-strategy)
 
 ## Other Resources
-  * [VPS Setup Guide](https://github.com/taniman/profit-trailer/wiki/VPS-Setup-Guide)
+  * [VPS/PM2 Setup Guide](https://github.com/taniman/profit-trailer/wiki/VPS-Setup-Guide)
