@@ -100,4 +100,5 @@ sell trigger indicates how much profit the coin should have to even think about 
  * EMAGAIN
  * SMASPREAD
  * SMAGAIN  
+ * LOSS  
 Check [buy and sell strategies](https://github.com/taniman/profit-trailer/wiki/Buying-and-Selling)
