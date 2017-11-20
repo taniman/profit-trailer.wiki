@@ -1,4 +1,4 @@
-### Don't forget to check [INDICATORS.properties](https://github.com/taniman/gunbotproxycommunity/wiki/ProxyBot---INDICATORS.properties) to setup your indicators correctly  
+### Don't forget to check [INDICATORS.properties](https://github.com/taniman/profit-trailer/wiki/ProxyBot---INDICATORS.properties) to setup your indicators correctly  
 # Buying
 ### Find below all buy strategies currently available
 
