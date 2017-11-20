@@ -53,7 +53,7 @@ Set this value to true to allow DCA to continue buying even if no new buys are a
 `ignore_sell_only_mode = false`
 
 Only buy coins if the buy cost will not let your balance go below specified amount
-min_buy_balance = 0.2
+`min_buy_balance = 0.2`  
 
 The strategy to use to sell the coins (GAIN)  
 `sell_strategy = GAIN`  
