@@ -6,7 +6,7 @@
 
 2. Start a chat with your bot's name (for ex. @MyTPBot) and press start button
 
-3. Start another chat with https://telegram.me/get_id_bot  
+3. Start another chat with https://telegram.me/id_chatbot 
    This bot will reveal your Chat ID
 
 4. Edit application.properties and set:  
